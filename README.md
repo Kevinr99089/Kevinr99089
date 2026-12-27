@@ -28,9 +28,7 @@ Three small websites, in French only, that share [one repository](https://github
 
 | Website | What it does |
 | :-- | :-- |
-| 🖨️ **[Atelier d'Affiches](https://kevinr99089.github.io/other-tools/)** | Creates price signs and free-form posters, to print or export to Word. |
-| 🕵️ **[Suis-je un bot ?](https://kevinr99089.github.io/other-tools/imabot/)** | Checks whether your browser looks like a bot to websites. |
-| 📦 **[Gestionnaire Archive.org](https://kevinr99089.github.io/other-tools/archivemanager/)** | Uploads and manages your files on Archive.org. |
+| 🖨️ **[Other-Tools](https://kevinr99089.github.io/other-tools/)** | A collection of several tools.
 
 ---
 
@@ -38,7 +36,7 @@ Three small websites, in French only, that share [one repository](https://github
 
 | Software | What it does |
 | :-- | :-- |
-| 🔌 **[PontLAN](https://github.com/Kevinr99089/PontLan)** (beta)<br><sub>Windows&nbsp;·&nbsp;[Download](https://github.com/Kevinr99089/PontLan/releases/latest)</sub> | Creates a temporary network drive between two PCs on the same local network, protected by a code. One portable `.exe`, no account, no cloud. |
+| 🔌 **[PontLAN](https://github.com/Kevinr99089/PontLan)** (beta)<br><sub>Windows&nbsp;·&nbsp;[Download](https://github.com/Kevinr99089/PontLan/releases/latest)</sub> | Creates a temporary network drive between two PCs on the same local network, protected by a code. One portable `.exe`, no account, no cloud. 
 
 ---
 
