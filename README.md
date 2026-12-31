@@ -42,7 +42,16 @@ Three small websites, in French only, that share [one repository](https://github
 
 ## 📱 Applications
 
-All for Android, and all forks: the credit goes to the original projects.
+All for Android.
+
+| Application | What it does |
+| :-- | :-- |
+| 📄 **[Fragment PDF](https://github.com/Kevinr99089/Fragment-PDF)**<br><sub>[Download](https://github.com/Kevinr99089/Fragment-PDF/releases/latest)</sub> | A discreet PDF viewer: no icon, no permission, it only appears when you open a PDF. Unofficial, inspired by the discontinued Google PDF Viewer. |
+| 💤 **[Dodo Disque](https://github.com/Kevinr99089/Dodo-Disk)** (beta)<br><sub>[Download](https://github.com/Kevinr99089/Dodo-Disk/releases/latest)</sub> | Puts a USB hard drive to sleep before you unplug it from your phone. No icon, no root: everything happens in one notification. |
+
+### 🍴 Forks
+
+The credit goes to the original projects.
 
 | Application | What I do with it |
 | :-- | :-- |
@@ -56,7 +65,7 @@ All for Android, and all forks: the credit goes to the original projects.
 
 I don't code and have no formal training, so I'd rather be upfront about it:
 
-- **AI-assisted (by Claude)**: Winhance Portable, MGO Tracker, Table Tools, NSMB Mario Vs Luigi, Other Tools, PontLAN and the Kotlin rewrite of MIFARE Classic Tool.
+- **AI-assisted (by Claude)**: Winhance Portable, MGO Tracker, Table Tools, NSMB Mario Vs Luigi, Other Tools, PontLAN, Fragment PDF, Dodo Disque and the Kotlin rewrite of MIFARE Classic Tool.
 - **No AI used**: Morphe.Builder and Obtainium.
 
 <div align="center">
