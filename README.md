@@ -47,7 +47,8 @@ All for Android.
 | Application | What it does |
 | :-- | :-- |
 | 📄 **[Fragment PDF](https://github.com/Kevinr99089/Fragment-PDF)**<br><sub>[Download](https://github.com/Kevinr99089/Fragment-PDF/releases/latest)</sub> | A discreet PDF viewer: no icon, no permission, it only appears when you open a PDF. Unofficial, inspired by the discontinued Google PDF Viewer. |
-| 💤 **[Dodo Disque](https://github.com/Kevinr99089/Dodo-Disk)** (beta)<br><sub>[Download](https://github.com/Kevinr99089/Dodo-Disk/releases/latest)</sub> | Puts a USB hard drive to sleep before you unplug it from your phone. No icon, no root: everything happens in one notification. |
+| 💤 **[Dodo Disque](https://github.com/Kevinr99089/Dodo-Disque)** (beta)<br><sub>[Download](https://github.com/Kevinr99089/Dodo-Disque/releases/latest)</sub> | Puts a USB hard drive to sleep before you unplug it from your phone. No icon, no root: everything happens in one notification. |
+| 🌳 **[Arbo TXT](https://github.com/Kevinr99089/Arbo-TXT)**<br><sub>[Download](https://github.com/Kevinr99089/Arbo-TXT/releases/latest)</sub> | Lists every folder and file of a drive, or of your phone, as a tree in a single `.txt`. It only reads, never changes anything. In French only. |
 
 ### 🍴 Forks
 
@@ -65,7 +66,7 @@ The credit goes to the original projects.
 
 I don't code and have no formal training, so I'd rather be upfront about it:
 
-- **AI-assisted (by Claude)**: Winhance Portable, MGO Tracker, Table Tools, NSMB Mario Vs Luigi, Other Tools, PontLAN, Fragment PDF, Dodo Disque and the Kotlin rewrite of MIFARE Classic Tool.
+- **AI-assisted (by Claude)**: Winhance Portable, MGO Tracker, Table Tools, NSMB Mario Vs Luigi, Other Tools, PontLAN, Fragment PDF, Dodo Disque, Arbo TXT and the Kotlin rewrite of MIFARE Classic Tool.
 - **No AI used**: Morphe.Builder and Obtainium.
 
 <div align="center">
